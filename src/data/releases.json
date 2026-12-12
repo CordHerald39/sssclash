@@ -20,9 +20,9 @@
     "publishedAt": "2026-11-26T08:31:49Z"
   },
   "clash-meta-android": {
-    "version": "v2.11.37",
-    "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.37",
-    "publishedAt": "2026-11-11T06:52:15Z"
+    "version": "v2.11.38",
+    "url": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/tag/v2.11.38",
+    "publishedAt": "2026-12-12T09:38:44Z"
   },
   "clashx-meta": {
     "version": "v1.4.48",
@@ -35,8 +35,8 @@
     "publishedAt": "2026-11-09T16:39:01Z"
   },
   "mihomo": {
-    "version": "v1.19.34",
-    "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.34",
-    "publishedAt": "2026-11-11T07:01:35Z"
+    "version": "v1.19.35",
+    "url": "https://github.com/MetaCubeX/mihomo/releases/tag/v1.19.35",
+    "publishedAt": "2026-12-12T09:47:27Z"
   }
 }
